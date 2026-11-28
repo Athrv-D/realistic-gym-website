@@ -73,6 +73,8 @@ function Index() {
         </div>
       </section>
 
+      <Amenities />
+
       <section className="bg-ink py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2">
           <img src={about} alt="Trainer spotting a member on the bench press" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
@@ -103,8 +105,6 @@ function Index() {
           ))}
         </div>
       </section>
-
-      <Amenities />
 
       <section className="bg-muted py-24">
         <SectionTitle eyebrow="Our Google Reviews" title="Beyond sweat, we build strength, resilience and community" />

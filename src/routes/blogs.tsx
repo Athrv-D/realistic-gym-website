@@ -1,10 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import g1 from "../assets/g1.jpg";
-import blogSquat from "../assets/blog-squat.jpg";
+import g4 from "../assets/g4.jpg";
 import blogDiet from "../assets/blog-diet.jpg";
-import blogKettlebell from "../assets/blog-kettlebell.jpg";
-import blogBoxing from "../assets/blog-boxing.jpg";
-import blogTrainer from "../assets/blog-trainer.jpg";
+import g2 from "../assets/g2.jpg";
+import about from "../assets/about.jpg";
 import { PageBanner, meta } from "../components/site";
 
 export const Route = createFileRoute("/blogs")({
@@ -13,11 +12,11 @@ export const Route = createFileRoute("/blogs")({
 });
 
 const POSTS = [
-  { img: blogSquat, date: "Nov 18, 2026", title: "5 squat mistakes holding back your gains", text: "Depth, bracing and foot position — fix these and watch your numbers climb." },
+  { img: g4, date: "Nov 18, 2026", title: "5 squat mistakes holding back your gains", text: "Depth, bracing and foot position — fix these and watch your numbers climb." },
   { img: blogDiet, date: "Nov 11, 2026", title: "Meal prep that works with an Indian diet", text: "Dal, rice, paneer and the portions that keep you lean without feeling starved." },
-  { img: blogKettlebell, date: "Nov 04, 2026", title: "Kettlebells for fat loss: a beginner plan", text: "A simple 3-day routine that burns calories and builds real strength." },
-  { img: blogBoxing, date: "Oct 21, 2026", title: "Why boxing is the ultimate cardio", text: "Footwork, power and endurance in one session." },
-  { img: blogTrainer, date: "Oct 07, 2026", title: "How a personal trainer speeds up progress", text: "Accountability, form checks and tracked data make all the difference." },
+  { img: g1, date: "Nov 04, 2026", title: "Kettlebells for fat loss: a beginner plan", text: "A simple 3-day routine that burns calories and builds real strength." },
+  { img: g2, date: "Oct 21, 2026", title: "Why boxing is the ultimate cardio", text: "Footwork, power and endurance in one session." },
+  { img: about, date: "Oct 07, 2026", title: "How a personal trainer speeds up progress", text: "Accountability, form checks and tracked data make all the difference." },
 ];
 
 function Blogs() {

@@ -6,4 +6,5 @@
 - [x] Add a diet/nutrition blog post with a matching photo
 - [x] Wire new blog photos into src/routes/blogs.tsx
 - [x] Verify /blogs in the preview
-- [ ] Site photos (hero, g1-g4, about): same single interior + Indian people + faces hidden
+- [x] Restore the original site photos and original blog photo placements; keep the added diet post
+- [x] Keep the newer home opening photo as the only exception to the original site photos

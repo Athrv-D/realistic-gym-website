@@ -7,6 +7,7 @@ import g2 from "../assets/g2.jpg";
 import g3 from "../assets/g3.jpg";
 import g4 from "../assets/g4.jpg";
 import { GYM, InfoStrip, SectionTitle, meta } from "../components/site";
+import { Amenities } from "../components/amenities";
 
 export const Route = createFileRoute("/")({
   head: () => meta("Iron Pulse Fitness — Feel the Burn", "Premium gym with certified trainers, specialized programs, nutrition guidance and data-driven training."),
@@ -102,6 +103,8 @@ function Index() {
           ))}
         </div>
       </section>
+
+      <Amenities />
 
       <section className="bg-muted py-24">
         <SectionTitle eyebrow="Our Google Reviews" title="Beyond sweat, we build strength, resilience and community" />

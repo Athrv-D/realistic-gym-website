@@ -8,3 +8,4 @@
 - [x] Verify /blogs in the preview
 - [x] Restore the original site photos and original blog photo placements; keep the added diet post
 - [x] Keep the newer home opening photo as the only exception to the original site photos
+- [x] Add the reference site's full amenities section to the home page and verify it on desktop and mobile

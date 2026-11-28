@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Shared header/footer/page banner live in src/components/site.tsx (GYM constants hold name, phone, hours) so contact details change in one place.
+- Keep the home amenities section in a focused component with its own list and existing site photos so its reference layout can change independently.
